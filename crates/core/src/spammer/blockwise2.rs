@@ -6,10 +6,10 @@ use futures::{Stream, StreamExt};
 use crate::{
     db::DbOps,
     generator::{seeder::Seeder, templater::Templater, PlanConfig},
-    test_scenario::{SpamTrigger, TestScenario},
+    test_scenario::TestScenario,
 };
 
-use super::{tx_actor::TxActorHandle, OnTxSent, Spammer};
+use super::{tx_actor::TxActorHandle, OnTxSent, SpamTrigger, Spammer};
 
 pub struct BlockwiseSpammer2<F>
 where
